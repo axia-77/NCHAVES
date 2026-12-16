@@ -1,372 +1,286 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-modelo="a">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NChaves – Peritos Médicos Associados</title>
-<meta name="claude:search" content="Site modelo da NChaves Peritos Médicos Associados, empresa de assistência técnica em perícias médicas trabalhistas, NTEP/FAP e auditoria ocupacional. Traz três modelos de identidade visual para escolher (claro, verde profundo e pericial), metodologia em cinco fases, simulador de FAP, pedido de orçamento e acesso à Área do cliente.">
-<meta name="description" content="Assistência técnica em perícias médicas trabalhistas, NTEP e FAP, auditoria de PCMSO e gestão ocupacional preventiva. Desde 2006, com cobertura em todo o Brasil.">
+<title>Proposta – Site novo NChaves</title>
+<meta name="claude:search" content="Proposta comercial da Axia para o site novo da NChaves Peritos Médicos Associados. Mostra os três modelos de site para escolha, o escopo, o plano de redes sociais, o plano básico de SEO e Google Ads, o investimento de implantação, o prazo em semanas e os planos de assinatura mensal para o site e o Portal em Apps Script.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0E3B2A">
 <link rel="icon" href="img/simbolo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Identidade NChaves — verde do logotipo #04A752, verde profundo #0E3B2A, cinza do descritivo #6D6E70 */
-:root{--verde:#04A752;--profundo:#0E3B2A;--cinza:#6D6E70;--menta:#D9F5E4;
- --bg:#fff;--ink:#12201A;--soft:#F2F7F4;--line:#DCE6E0;--muted:#4E5A54;--card:#fff;--hero:#fff;--heroInk:#12201A;--acc:var(--verde);--accInk:#fff;--band:var(--profundo);--bandInk:#fff;--logo:url(img/logo.png)}
-html[data-modelo=b]{--bg:#0E3B2A;--ink:#F2FBF5;--soft:#13493456;--line:#2A5C47;--muted:#B8D2C4;--card:#134934;--hero:#0E3B2A;--heroInk:#fff;--acc:#3BD47F;--accInk:#062417;--band:#04A752;--bandInk:#04210F}
-html[data-modelo=c]{--bg:#F3F5F4;--ink:#15201B;--soft:#fff;--line:#D5DDD8;--muted:#4E5A54;--card:#fff;--hero:#04A752;--heroInk:#fff;--acc:#0E3B2A;--accInk:#fff;--band:#15201B;--bandInk:#fff}
-html[data-theme=dark]:not([data-modelo=b]){--bg:#0D1512;--ink:#EAF3EE;--soft:#14201B;--line:#24342C;--muted:#A9BBB1;--card:#14201B}
+:root{color-scheme:light dark;--verde:#04A752;--prof:#0E3B2A;--menta:#3BD47F;--bg:light-dark(#fff,#0D1512);--soft:light-dark(#F2F7F4,#14201B);--ink:light-dark(#12201A,#EAF3EE);--line:light-dark(#DCE6E0,#24342C);--muted:light-dark(#4E5A54,#A9BBB1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
-h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px}
-a{color:inherit}img{max-width:100%;display:block}
-.w{max-width:1240px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--accInk);font-weight:600;text-decoration:none;border:0;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
-.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0 0 .5em}h2{font-size:clamp(28px,3.8vw,40px)}h3{font-size:18px}
+a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:72px 0}
+.lead{color:var(--muted);font-size:18px;max-width:66ch}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--verde);color:#fff;font-weight:600;text-decoration:none}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
 :focus-visible{outline:3px solid var(--verde);outline-offset:3px}
-section{padding:84px 0}html{scroll-padding-top:80px;scroll-behavior:smooth}
-.lead{font-size:18px;color:var(--muted);max-width:62ch}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:22px;height:72px}
-.logo{width:150px;height:64px;background:var(--logo) left center/contain no-repeat;flex:none}
-html[data-modelo=b] .logo{--logo:url(img/logo-branco.png)}
-nav{display:flex;gap:20px;margin-left:auto;font-weight:500;font-size:15px}
-nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
-header .btn{min-height:42px;padding:0 18px;font-size:15px}
-#menu{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;font-size:26px}
-@media(max-width:980px){nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line)}nav.on{display:flex}#menu{display:block}header .btn{display:none}}
+.hd{background:var(--prof);color:#fff;overflow:hidden}
+.hd .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:48px 64px}
+.hd .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
+.top .lg{width:190px;height:60px;background:url(img/logo-branco.png) left/contain no-repeat}
+.top span{font-size:14px;opacity:.75}
+.hd h1{font-size:clamp(36px,5vw,56px)}
+.hd p{opacity:.88;font-size:19px;max-width:54ch}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.kpi div{background:#ffffff14;border-radius:16px;padding:16px}
+.kpi b{display:block;font:800 clamp(22px,2.6vw,30px) Montserrat;color:var(--menta)}
+.kpi span{font-size:14px;opacity:.85}
+.mock{position:relative;height:420px}
+.mock a{position:absolute;width:62%;aspect-ratio:16/10;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px #0008;border:6px solid #fff;display:block;text-decoration:none}
+.mock a:nth-child(1){left:0;top:0;background:#fff url(img/fundo.jpg) right bottom/52% auto no-repeat}
+.mock a:nth-child(2){left:19%;top:22%;background:#0E3B2A url(img/mapa-branco.png) 88% 50%/40% auto no-repeat}
+.mock a:nth-child(3){left:38%;top:44%;background:#04A752}
+.mock a i{position:absolute;left:8%;top:18%;width:44%;font:800 clamp(10px,1.3vw,15px)/1.15 Montserrat;font-style:normal}
+.mock a:nth-child(1) i{color:#12201A}.mock a:nth-child(2) i,.mock a:nth-child(3) i{color:#fff}
+.mock a b{position:absolute;left:8%;bottom:10%;font:700 12px Inter;padding:5px 10px;border-radius:999px;background:#111;color:#fff}
+@media(max-width:900px){.hd .w{grid-template-columns:1fr}.mock{height:300px}}
+nav.sc{display:flex;gap:8px;padding:12px 20px;max-width:1240px;margin:0 auto}
+nav.sc a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:600}
+@media(min-width:900px){.navb{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}}
 </style>
-<header>
- <div class="w">
-  <a class="logo" href="#topo" aria-label="NChaves – início"></a>
-  <nav id="nav">
-   <a href="#empresa">Empresa</a><a href="#servicos">Serviços</a><a href="#metodo">Metodologia</a><a href="#fap">NTEP e FAP</a><a href="#time">Time</a><a href="#contato">Contato</a>
-  </nav>
-  <button id="menu" aria-label="Abrir menu">☰</button>
-  <a class="btn" href="area/index.html">Área do cliente</a>
- </div>
-</header>
-
-<style>
-.hero{background:var(--hero);color:var(--heroInk);padding:0;overflow:hidden}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;min-height:calc(100vh - 72px);max-height:820px;padding-block:48px}
-.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;letter-spacing:-.01em}
-.hero h1 b{color:var(--verde)}
-html[data-modelo=b] .hero h1 b{color:#3BD47F}html[data-modelo=c] .hero h1 b{color:#fff;text-decoration:underline 4px #0E3B2A;text-underline-offset:8px}
-.hero p{font-size:19px;opacity:.88;max-width:52ch;margin:0 0 28px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-html[data-modelo=c] .hero .btn:not(.o){background:#0E3B2A;color:#fff}
-.pic{display:none;position:relative}
-html[data-modelo=a] .pa,html[data-modelo=b] .pb,html[data-modelo=c] .pc{display:block}
-.pa{margin-right:calc(-50vw + 620px);height:min(72vh,600px);border-radius:28px 0 0 28px;background:url(img/fundo.jpg) 30% center/cover}
-@media(max-width:1280px){.pa{margin-right:-20px}}
-.pb img{width:100%;max-width:560px;margin-left:auto;filter:drop-shadow(0 20px 60px #0008)}
-.pb span{position:absolute;right:6%;bottom:8%;background:#3BD47F;color:#062417;font:700 15px Montserrat;padding:10px 16px;border-radius:999px}
-.pc ol{list-style:none;margin:0;padding:28px;background:#fff;color:#15201B;border-radius:22px;box-shadow:0 30px 80px #0E3B2A55;display:grid;gap:4px}
-.pc li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #E3EAE6}
-.pc li:last-child{border:0}
-.pc li i{font:800 16px Montserrat;font-style:normal;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#E3F6EB;color:#04A752}
-.pc small{display:block;color:#4E5A54;font-size:14px}
-.pc h3{margin:0;font-size:15px;color:#04A752}.pc li.t{display:block;padding-top:0}
-@media(max-width:860px){.hero .w{grid-template-columns:1fr;min-height:0;max-height:none}.pa{height:300px;margin:0 -20px;border-radius:0}}
-</style>
-<section class="hero" id="topo">
+<header class="hd">
+ <div class="w top"><div class="lg" role="img" aria-label="NChaves"></div><span>Proposta Axia · 16/12/2026 · válida por 15 dias</span></div>
  <div class="w">
   <div>
-   <h1>Perícia médica trabalhista com <b>estratégia técnica</b> do início ao laudo.</h1>
-   <p>Assistência técnica em perícias, NTEP e FAP, auditoria de PCMSO e gestão ocupacional preventiva para empresas, desde 2006 e em todo o Brasil.</p>
-   <div class="cta"><a class="btn" href="#orcamento">Solicitar orçamento</a><a class="btn o" href="#metodo">Como trabalhamos</a></div>
+   <h1>Site novo, portal integrado e presença digital para a NChaves</h1>
+   <p>Três modelos para escolher, área do cliente ligada ao Portal de Perícia, redes padronizadas e o básico de Google bem feito — com evolução contínua por assinatura.</p>
+   <div class="kpi" id="kpi"></div>
   </div>
-  <div class="pic pa" role="img" aria-label="Portal de Perícia Médica NChaves"></div>
-  <div class="pic pb"><img src="img/mapa-branco.png" alt="Mapa do Brasil formado por engrenagens, símbolo da NChaves"><span>Cobertura nacional</span></div>
-  <div class="pic pc"><ol><li class="t"><h3>Assistência técnica em 5 fases</h3></li>
-   <li><i>1</i><div>Estudo da inicial<small>Pontos favoráveis e desfavoráveis</small></div></li>
-   <li><i>2</i><div>Quesitos e assistente técnico<small>Perfil adequado ao caso</small></div></li>
-   <li><i>3</i><div>Acompanhamento da perícia<small>Parecer e vistoria do posto de trabalho</small></div></li>
-   <li><i>4</i><div>Manifestação sobre o laudo<small>Subsídios e novos quesitos</small></div></li>
-   <li><i>5</i><div>Segunda instância<small>Subsídios para recurso</small></div></li>
-  </ol></div>
+  <div class="mock" aria-label="Os três modelos">
+   <a href="site/index.html#modelo-a"><i>Perícia médica trabalhista com estratégia técnica</i><b>A · Clínico</b></a>
+   <a href="site/index.html#modelo-b"><i>Perícia médica trabalhista com estratégia técnica</i><b>B · Verde profundo</b></a>
+   <a href="site/index.html#modelo-c"><i>Perícia médica trabalhista com estratégia técnica</i><b>C · Pericial</b></a>
+  </div>
  </div>
-</section>
+</header>
+<div class="navb"><nav class="sc scroll"><a href="#modelos">Modelos</a><a href="#escopo">Escopo</a><a href="#redes">Redes</a><a href="#seo">SEO</a><a href="#ads">Google Ads</a><a href="#prazo">Prazo</a><a href="#investimento">Investimento</a><a href="#assinatura">Assinatura</a></nav></div>
 
 <style>
-.nums{background:var(--band);color:var(--bandInk);padding:34px 0}
-.nums .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.nums b{display:block;font:800 clamp(28px,3.6vw,40px)/1 Montserrat}
-.nums span{font-size:15px;opacity:.85}
-@media(max-width:700px){.nums .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.md{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.md a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.md .pv{height:180px;position:relative}
+.md .pv i{position:absolute;left:22px;top:26px;width:52%;font:800 19px/1.12 Montserrat;font-style:normal}
+.md .t{padding:18px 22px}
+.md p{margin:0;color:var(--muted);font-size:15px}
+.md span{display:inline-block;margin-top:12px;font-weight:600;color:var(--verde)}
+@media(max-width:900px){.md{grid-template-columns:1fr}}
 </style>
-<div class="nums"><div class="w">
- <div><b>2006</b><span>no mercado de perícia trabalhista</span></div>
- <div><b>5 fases</b><span>da petição inicial à 2ª instância</span></div>
- <div><b>Brasil</b><span>sócios e parceiros médicos regionais</span></div>
- <div><b>1 gestor</b><span>dedicado a cada cliente</span></div>
-</div></div>
+<section id="modelos"><div class="w">
+ <h2>Escolha um dos três modelos</h2>
+ <p class="lead">Mesmo conteúdo e mesmas funções, três personalidades. Abra cada um, navegue até o fim e responda com a letra.</p>
+ <div class="md">
+  <a href="site/index.html#modelo-a"><div class="pv" style="background:#fff url(img/fundo.jpg) right/60% auto no-repeat"><i style="color:#12201A">Perícia com estratégia técnica</i></div><div class="t"><h3>A · Clínico</h3><p>Claro e acolhedor, com a arte do Portal de Perícia em destaque. O mais próximo de uma clínica moderna.</p><span>Abrir modelo A →</span></div></a>
+  <a href="site/index.html#modelo-b"><div class="pv" style="background:#0E3B2A url(img/mapa-branco.png) 92% 50%/42% auto no-repeat"><i style="color:#fff">Perícia com estratégia técnica</i></div><div class="t"><h3>B · Verde profundo</h3><p>Escuro e institucional, com o mapa de engrenagens e o selo de cobertura nacional. Passa solidez.</p><span>Abrir modelo B →</span></div></a>
+  <a href="site/index.html#modelo-c"><div class="pv" style="background:#04A752"><i style="color:#fff">Perícia com estratégia técnica</i></div><div class="t"><h3>C · Pericial</h3><p>Verde vivo com o método de 5 fases logo na abertura. Foca em processo e resultado.</p><span>Abrir modelo C →</span></div></a>
+ </div>
+</div></section>
 
 <style>
-#empresa .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
-.mvv{display:grid;gap:14px}
-.mvv div{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
-.mvv h3{color:var(--acc);margin-bottom:6px}
-html[data-modelo=b] .mvv div{background:var(--card)}
-.mvv p{margin:0;color:var(--muted)}
-@media(max-width:860px){#empresa .w{grid-template-columns:1fr;gap:28px}}
+#escopo{background:var(--soft)}
+.es{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.es article{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+.es ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.es li{margin-bottom:4px}
+.fora{margin-top:22px;font-size:15px;color:var(--muted)}
+@media(max-width:900px){.es{grid-template-columns:1fr}}
 </style>
-<section id="empresa"><div class="w">
+<section id="escopo"><div class="w">
+ <h2>Escopo do projeto</h2>
+ <p class="lead">O que a NChaves recebe na implantação.</p>
+ <div class="es" id="es"></div>
+ <p class="fora"><b>Fora do escopo:</b> fotografia e vídeo profissionais, textos jurídicos assinados, verba de mídia do Google Ads (paga direto ao Google) e custos de domínio, que continuam com a NChaves.</p>
+</div></section>
+
+<style>
+.rd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.rd ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rd li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rd li b{color:var(--verde);font-family:Montserrat}
+.redes{display:grid;gap:12px}
+.redes>div{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:16px}
+.redes i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font:800 18px Montserrat;font-style:normal}
+.redes p{margin:0;font-size:15px;color:var(--muted)}
+@media(max-width:900px){.rd{grid-template-columns:1fr}}
+</style>
+<section id="redes"><div class="w rd">
  <div>
-  <h2>Medicina do trabalho a serviço da defesa da empresa.</h2>
-  <p class="lead">A NChaves Peritos Médicos Associados atua desde 2006 em perícias médicas trabalhistas, em disputas de saúde e segurança do trabalho e em conflitos da prática médica.</p>
-  <p class="lead">Aplicamos conhecimento técnico-científico para defender o interesse do cliente, com ênfase em prevenção, ética e respeito à legislação.</p>
+  <h2>Redes sociais</h2>
+  <p class="lead">Facebook, Instagram e LinkedIn com o mesmo nome, foto, capas e linguagem do site, seguindo a Resolução CFM 2.336/2023.</p>
+  <ol>
+   <li><b>Semanas 1–2</b><span>Perfis, @nchavesperitos, acessos, capas e bios</span></li>
+   <li><b>Semanas 2–4</b><span>9 posts de grade e 2 artigos para o LinkedIn</span></li>
+   <li><b>Semana 5–6</b><span>Lançamento junto com o site novo</span></li>
+   <li><b>Mês 2 em diante</b><span>3 posts por semana + stories (no plano Completo)</span></li>
+  </ol>
+  <p style="margin-top:20px"><a class="btn" href="plano/index.html">Ver o plano completo de redes</a></p>
  </div>
- <div class="mvv">
-  <div><h3>Missão</h3><p>Defender os interesses dos clientes em litígios de saúde e segurança do trabalho com rigor técnico-científico e prevenção.</p></div>
-  <div><h3>Visão</h3><p>Ser parceira próxima do cliente, de seus prepostos e de seus advogados.</p></div>
-  <div><h3>Valores</h3><p>Comprometimento e sigilo com cada documento; inteligência no estudo dos fatos; ética apoiada em fontes médicas reconhecidas.</p></div>
- </div>
-</div></section>
-
-<style>
-#servicos{background:var(--soft)}
-html[data-modelo=b] #servicos{background:#0A2F21}
-.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
-.sv article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
-.sv svg{width:46px;height:46px;color:var(--acc);margin-bottom:18px}
-.sv ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
-.sv p{color:var(--muted);margin:0}
-.extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.extra span{padding:9px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
-@media(max-width:900px){.sv{grid-template-columns:1fr}}
-</style>
-<section id="servicos"><div class="w">
- <h2>Serviços</h2>
- <p class="lead">Três frentes que se complementam: defender bem hoje e reduzir o passivo de amanhã.</p>
- <div class="sv">
-  <article>
-   <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M14 6v14a10 10 0 0 0 20 0V6"/><path d="M24 30v6a6 6 0 0 0 12 0v-4"/><circle cx="36" cy="28" r="4"/></svg>
-   <h3>Assistência técnica em perícias</h3>
-   <p>Acompanhamento técnico de perícias médicas em processos trabalhistas, de reintegração e cíveis de indenização.</p>
-   <ul><li>Quesitos e indicação de assistente técnico</li><li>Parecer médico e vistoria do posto de trabalho</li><li>Subsídios para manifestação e recurso</li></ul>
-  </article>
-  <article>
-   <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 40h36"/><path d="M10 34l9-10 8 6 13-16"/><path d="M33 14h7v7"/></svg>
-   <h3>NTEP e FAP</h3>
-   <p>Programas de gestão de saúde e segurança que adequam a empresa à legislação previdenciária e buscam reduzir o FAP.</p>
-   <ul><li>Análise do nexo CID-10 × CNAE</li><li>Contestação de NTEP e revisão do FAP</li><li>Prevenção de ações regressivas do INSS</li></ul>
-  </article>
-  <article>
-   <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="10" y="6" width="28" height="36" rx="4"/><path d="M17 16h14M17 24h14M17 32h8"/><circle cx="34" cy="34" r="6"/><path d="M38.5 38.5 43 43"/></svg>
-   <h3>Auditoria e gestão ocupacional preventiva</h3>
-   <p>Auditoria de documentos médico-ocupacionais e técnico-legais para encontrar falhas antes que virem passivo.</p>
-   <ul><li>PCMSO, PPP, PGR/PPRA e prontuários</li><li>Laudos ergonômicos e fichas de EPI</li><li>Plano de investimentos priorizado</li></ul>
-  </article>
- </div>
- <div class="extra"><span>Discordância de altas previdenciárias</span><span>Estudos de incapacidade laboral</span><span>Auditoria de prontuários médicos</span><span>Processos cíveis de indenização</span></div>
-</div></section>
-
-<style>
-.fases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:f}
-.fases div{padding:26px 22px 8px;border-top:4px solid var(--line);position:relative}
-.fases div:nth-child(-n+5){border-top-color:var(--verde)}
-.fases div::before{counter-increment:f;content:counter(f);position:absolute;top:-24px;left:22px;width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;font:800 18px/44px Montserrat;text-align:center}
-.fases h3{margin-top:14px}.fases p{color:var(--muted);margin:0;font-size:15px}
-@media(max-width:900px){.fases{grid-template-columns:1fr;gap:0}.fases div{border-top:0;border-left:4px solid var(--verde);padding:6px 0 26px 34px}.fases div::before{left:-24px;top:0}.fases h3{margin-top:8px}}
-</style>
-<section id="metodo"><div class="w">
- <h2>Metodologia em cinco fases</h2>
- <p class="lead">Uma abordagem proativa, que já considera a questão judicial desde o primeiro documento.</p>
- <div class="fases">
-  <div><h3>Estudo do caso</h3><p>Análise da petição inicial e dos documentos, com pontos favoráveis e desfavoráveis.</p></div>
-  <div><h3>Quesitos</h3><p>Elaboração de quesitos, indicação do assistente técnico e subsídios para a defesa.</p></div>
-  <div><h3>Perícia</h3><p>Acompanhamento da avaliação médico-pericial e da vistoria do posto de trabalho, com parecer.</p></div>
-  <div><h3>Manifestação</h3><p>Subsídios sobre as conclusões do perito e novos quesitos quando necessário.</p></div>
-  <div><h3>Recurso</h3><p>Subsídios para a segunda instância e quesitos complementares.</p></div>
+ <div class="redes">
+  <div><i style="background:#0A66C2">in</i><div><h3>LinkedIn · canal principal</h3><p>Página da empresa para RH, jurídico e SESMT. Artigos quinzenais das sócias.</p></div></div>
+  <div><i style="background:#C13584">IG</i><div><h3>Instagram · autoridade</h3><p>Carrosséis educativos, bastidores e destaques por serviço.</p></div></div>
+  <div><i style="background:#1877F2">f</i><div><h3>Facebook · presença</h3><p>Renomear a página “NC Group” e espelhar os posts; avaliações e contato.</p></div></div>
  </div>
 </div></section>
 
 <style>
-#fap{background:var(--band);color:var(--bandInk)}
-#fap .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
-#fap .lead{color:inherit;opacity:.85}
-.sim{background:var(--bg);color:var(--ink);border-radius:24px;padding:28px;display:grid;gap:16px}
-.sim label{display:grid;gap:6px;font-weight:600;font-size:15px}
-.sim input,.sim select{font:16px Inter;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink)}
-.sim input[type=range]{padding:0;accent-color:var(--verde);background:none;border:0}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid var(--line);padding-top:16px}
-.res b{display:block;font:800 clamp(18px,2.2vw,24px) Montserrat}
-.res span{font-size:13px;color:var(--muted)}
-.res .eco b{color:var(--verde)}
-.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--verde)}
-.note{font-size:13px;color:var(--muted);margin:0}
-@media(max-width:900px){#fap .w{grid-template-columns:1fr}}
+#seo{background:var(--prof);color:#fff}#seo .lead{color:#fff;opacity:.85}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.sg article{background:#ffffff12;border-radius:20px;padding:22px}
+.sg h3{color:var(--menta)}
+.sg ul{margin:0;padding-left:18px;font-size:15px}.sg li{margin-bottom:6px}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.kw span{background:#fff;color:#0E3B2A;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+@media(max-width:960px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sg{grid-template-columns:1fr}}
 </style>
-<section id="fap"><div class="w">
+<section id="seo"><div class="w">
+ <h2>Plano básico de SEO</h2>
+ <p class="lead">Fazer a NChaves aparecer para quem procura assistente técnico, NTEP e FAP — sem depender só de anúncio.</p>
+ <div class="sg">
+  <article><h3>1 · Técnico</h3><ul><li>Uma página por serviço, com URL e título próprios</li><li>Dados estruturados de serviço profissional e organização</li><li>Sitemap, robots e site rápido no celular</li><li>Redirecionamento 301 das páginas antigas</li></ul></article>
+  <article><h3>2 · Google</h3><ul><li>Search Console e Google Analytics 4</li><li>Perfil da Empresa no Google (Paraíso, SP)</li><li>Nome, endereço e telefone iguais em tudo</li><li>Conversões: formulário, telefone e WhatsApp</li></ul></article>
+  <article><h3>3 · Conteúdo</h3><ul><li>Guias: NTEP, FAP, quesitos, PCMSO</li><li>2 artigos por mês no plano Evolução</li><li>Perguntas frequentes em cada serviço</li><li>Artigo republicado no LinkedIn</li></ul></article>
+  <article><h3>4 · Autoridade</h3><ul><li>Diretórios médicos e empresariais</li><li>Links das redes e de parceiros</li><li>Avaliações de clientes no Perfil Google</li><li>Relatório mensal de posições</li></ul></article>
+ </div>
+ <div class="kw" aria-label="Palavras-chave iniciais"><span>assistente técnico perícia médica trabalhista</span><span>assistência técnica pericial</span><span>contestação de NTEP</span><span>revisão do FAP</span><span>auditoria de PCMSO</span><span>quesitos perícia médica</span><span>nexo técnico epidemiológico</span><span>perícia de insalubridade e doença ocupacional</span></div>
+</div></section>
+
+<style>
+.ad{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
+.cp{display:grid;gap:14px}
+.cp article{border:1px solid var(--line);border-radius:20px;padding:22px}
+.cp p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.ads{background:var(--soft);border-radius:20px;padding:22px;font-size:15px}
+.ads dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0}
+.ads dt{font-weight:600}.ads dd{margin:0;color:var(--muted)}
+.big{font:800 34px Montserrat;color:var(--verde);display:block}
+@media(max-width:900px){.ad{grid-template-columns:1fr}}
+</style>
+<section id="ads"><div class="w ad">
  <div>
-  <h2>Quanto o seu FAP está custando?</h2>
-  <p class="lead">O FAP multiplica a alíquota RAT de 1%, 2% ou 3% sobre a folha, e pode variar de 0,5000 a 2,0000. Nexos indevidos pelo NTEP elevam o índice, abrem espaço para ações regressivas do INSS e aumentam o custo de produção.</p>
-  <p class="lead">Simule ao lado e fale com a nossa equipe para revisar os seus nexos.</p>
- </div>
- <form class="sim" id="sim" onsubmit="return false">
-  <div class="row">
-   <label>Folha de salários mensal (R$)<input id="folha" type="number" min="0" step="1000" value="850000" inputmode="numeric"></label>
-   <label>Alíquota RAT<select id="rat"><option value="1">1% – risco leve</option><option value="2">2% – risco médio</option><option value="3" selected>3% – risco grave</option></select></label>
+  <h2>Google Ads básico</h2>
+  <p class="lead">Anúncios só na Rede de Pesquisa, para quem já está procurando o serviço. Começa depois do site no ar, para medir cada pedido.</p>
+  <div class="cp">
+   <article><h3>Campanha 1 · Assistência técnica em perícia</h3><p>Termos de assistente técnico, quesitos e acompanhamento de perícia trabalhista.</p><p>Leva para a página do serviço com o formulário.</p></article>
+   <article><h3>Campanha 2 · NTEP e FAP</h3><p>Termos de contestação de NTEP, revisão e redução do FAP.</p><p>Leva para o simulador de FAP do site.</p></article>
   </div>
-  <label><span>FAP atual: <output id="fapv">1,3500</output></span><input id="fap1" type="range" min="0.5" max="2" step="0.01" value="1.35"></label>
-  <label><span>FAP meta: <output id="metav">1,0000</output></span><input id="fap2" type="range" min="0.5" max="2" step="0.01" value="1"></label>
-  <div class="res">
-   <div><b id="r1">–</b><span>RAT ajustado ao ano, hoje</span></div>
-   <div><b id="r2">–</b><span>com o FAP meta</span></div>
-   <div class="eco"><b id="r3">–</b><span>diferença em 12 meses</span></div>
-  </div>
-  <div class="bar"><i id="rb" style="width:0"></i></div>
-  <p class="note">Estimativa simples: folha × 13,33 (com 13º e férias) × RAT × FAP. Não substitui a análise do extrato do FAP.</p>
- </form>
-</div></section>
-
-<style>
-.dif{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
-.dif div{border-left:4px solid var(--verde);padding:4px 0 4px 18px}
-.dif p{color:var(--muted);margin:0;font-size:15px}
-@media(max-width:900px){.dif{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.dif{grid-template-columns:1fr}}
-</style>
-<section id="diferenciais"><div class="w">
- <h2>Por que a NChaves</h2>
- <div class="dif">
-  <div><h3>Gestor dedicado</h3><p>Um gestor acompanha cada cliente do início ao fim, com médicos especializados em cada fase processual.</p></div>
-  <div><h3>Portal de gestão</h3><p>Processos, documentos e relatórios num portal próprio, com acesso controlado e trilha de auditoria.</p></div>
-  <div><h3>Just in time</h3><p>Equipe estruturada para prazos curtos e situações emergenciais, sem perder qualidade.</p></div>
-  <div><h3>Parceria real</h3><p>Atuação ética, próxima do preposto e do advogado do cliente.</p></div>
+ </div>
+ <div class="ads">
+  <span class="big" id="verba"></span><p style="margin:0 0 18px;color:var(--muted)">verba mensal sugerida, paga direto ao Google</p>
+  <dl>
+   <dt>Região</dt><dd>São Paulo e Grande SP no início; capitais depois</dd>
+   <dt>Horário</dt><dd>Dias úteis, horário comercial</dd>
+   <dt>Negativas</dt><dd>curso, concurso, vaga, emprego, perito do INSS, pessoa física</dd>
+   <dt>Medição</dt><dd>Formulário, clique em telefone e WhatsApp</dd>
+   <dt>Regras</dt><dd>Sem promessa de resultado, conforme o CFM</dd>
+   <dt>Fase 2</dt><dd>LinkedIn Ads para RH e jurídico de empresas</dd>
+  </dl>
  </div>
 </div></section>
 
 <style>
-#time{background:var(--soft)}html[data-modelo=b] #time{background:#0A2F21}
-.tm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
-.tm article{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.av{width:72px;height:72px;border-radius:50%;background:var(--menta);color:#0E3B2A;display:grid;place-items:center;font:800 22px Montserrat}
-.tm p{margin:0;color:var(--muted);font-size:15px}
-.cli{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;align-items:center}
-.cli b{font:700 20px Montserrat;padding:14px 24px;border:1px solid var(--line);border-radius:14px;background:var(--card);opacity:.8}
-.tag{font-size:13px;color:var(--muted)}
-@media(max-width:800px){.tm{grid-template-columns:1fr}}
+#prazo{background:var(--soft)}
+.sem{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:26px}
+.sem div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px;border-top:6px solid var(--verde)}
+.sem b{display:block;font:800 14px Montserrat;color:var(--verde);margin-bottom:6px}
+.sem p{margin:0;font-size:14px;color:var(--muted)}
+@media(max-width:1000px){.sem{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.sem{grid-template-columns:1fr}}
 </style>
-<section id="time"><div class="w">
- <h2>Equipe técnica coordenadora</h2>
- <p class="lead">Médicas do trabalho e peritas à frente de uma rede de parceiros em todo o país.</p>
- <div class="tm">
-  <article><div class="av">DF</div><div><h3>Dra. Daniella Regina Freitas</h3><p>Diretora Técnica · Medicina do Trabalho</p></div></article>
-  <article><div class="av">MR</div><div><h3>Dra. Maria Henriqueta Rennó</h3><p>Responsável Técnica · Ortopedia e Perícia Médica</p></div></article>
- </div>
- <div class="cli"><span class="tag">Já confiaram na NChaves:</span><b>Amanco</b><b>Breda</b><b>Swissport</b><span class="tag">(lista do site atual, a confirmar e trocar pelas logos)</span></div>
+<section id="prazo"><div class="w">
+ <h2>Prazo médio: 6 semanas</h2>
+ <p class="lead">Cerca de 30 dias úteis a partir do aceite, contando que a NChaves envie textos, CRM/RQE e acessos na primeira semana. Cada etapa é validada antes da próxima.</p>
+ <div class="sem" id="sem"></div>
 </div></section>
 
 <style>
-#orcamento .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px}
-.ct p{margin:0 0 14px}.ct b{display:block;font-size:13px;color:var(--muted);font-weight:500}
-.ct a{font-weight:600;text-decoration:none;font-size:18px}
-form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:28px}
-html[data-modelo=b] form.f{background:var(--card)}
-form.f label{display:grid;gap:6px;font-weight:600;font-size:14px}
-form.f .full{grid-column:1/-1}
-form.f input,form.f select,form.f textarea{font:16px Inter;min-height:46px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
-form.f textarea{min-height:110px;resize:vertical}
-#ok{grid-column:1/-1;margin:0;font-weight:600;color:var(--verde)}
-@media(max-width:860px){#orcamento .w{grid-template-columns:1fr}form.f{grid-template-columns:1fr}}
+.inv{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+td small{display:block;color:var(--muted)}
+tr.sub td{font-weight:600}
+.tot{background:var(--prof);color:#fff;border-radius:24px;padding:30px}
+.tot s{opacity:.6}
+.tot b{display:block;font:800 clamp(36px,5vw,52px)/1.1 Montserrat;color:var(--menta);margin:6px 0 10px}
+.tot p{margin:0 0 8px;opacity:.88}
+@media(max-width:900px){.inv{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
 </style>
-<section id="orcamento"><div class="w" id="contato">
- <div class="ct">
-  <h2>Fale com a NChaves</h2>
-  <p class="lead">Conte o caso. Retornamos com a proposta e o gestor que vai acompanhar a sua empresa.</p>
-  <p><b>Telefones</b><a href="tel:+551132533522">(11) 3253-3522</a> · <a href="tel:+5511993603158">(11) 99360-3158</a></p>
-  <p><b>E-mail</b><a href="mailto:info@nchaves.com.br">info@nchaves.com.br</a></p>
-  <p><b>Endereço</b>Rua Cel. Oscar Porto, 813, cj. 103 – Paraíso, São Paulo/SP – 04003-004</p>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section id="investimento"><div class="w inv">
+ <div>
+  <h2>Investimento na implantação</h2>
+  <table class="stack"><thead><tr><th>Item</th><th>Valor</th></tr></thead><tbody id="itens"></tbody></table>
  </div>
- <form class="f" id="form">
-  <label>Nome<input id="nome" required autocomplete="name"></label>
-  <label>Empresa<input id="empresa_f" required autocomplete="organization"></label>
-  <label>E-mail<input id="email" type="email" required autocomplete="email"></label>
-  <label>Telefone<input id="tel" type="tel" autocomplete="tel"></label>
-  <label class="full">Serviço<select id="servico"><option>Assistência técnica em perícia</option><option>NTEP e FAP</option><option>Auditoria e gestão ocupacional</option><option>Outro</option></select></label>
-  <label class="full">Mensagem<textarea id="msg" placeholder="Nº de processos, prazos, cidade da perícia…"></textarea></label>
-  <div class="full"><button class="btn" type="submit">Enviar pedido de orçamento</button></div>
-  <p id="ok" hidden></p>
- </form>
+ <div class="tot">
+  <span>Pacote completo</span>
+  <b id="pacote"></b>
+  <p>de <s id="soma"></s> pelos itens avulsos</p>
+  <p>Pagamento: 50% no aceite e 50% na entrada no ar, ou em 3 parcelas sem juros.</p>
+ </div>
 </div></section>
 
 <style>
-footer{background:var(--profundo);color:#E5F2EA;padding:56px 0 28px}
-html[data-modelo=c] footer{background:#15201B}
-footer .w{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
-footer .lg{width:190px;height:60px;background:url(img/logo-branco.png) left/contain no-repeat;margin-bottom:12px}
-footer p,footer a{font-size:14px;opacity:.85;margin:0 0 8px;display:block;text-decoration:none}
-footer h3{font-size:15px}
-.soc{display:flex;gap:10px}.soc a{width:44px;height:44px;border-radius:50%;background:#ffffff1a;display:grid;place-items:center;font-weight:700}
-.leg{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media(max-width:800px){footer .w{grid-template-columns:1fr}}
+#assinatura{background:var(--soft)}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.pl article{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column}
+.pl article.rec{border:3px solid var(--verde);position:relative}
+.pl article.rec::before{content:"Recomendado";position:absolute;top:-14px;left:24px;background:var(--verde);color:#fff;font:700 12px Inter;padding:4px 12px;border-radius:999px}
+.pl b{font:800 34px Montserrat}.pl b small{font:500 15px Inter;color:var(--muted)}
+.pl ul{margin:14px 0 0;padding-left:18px;font-size:15px}.pl li{margin-bottom:6px}
+.pl p{color:var(--muted);font-size:15px;margin:6px 0 0}
+.cond{margin-top:22px;font-size:14px;color:var(--muted)}
+@media(max-width:960px){.pl{grid-template-columns:1fr}}
+footer{background:var(--prof);color:#E5F2EA;text-align:center;padding:36px 20px;font-size:14px}
+footer a{color:#fff}
 </style>
-<footer><div class="w">
- <div><div class="lg" role="img" aria-label="NChaves"></div>
-  <p>NChaves Peritos Médicos Associados Medicina Ocupacional S/S Ltda. EPP<br>CNPJ 08.236.973/0001-36</p>
-  <p>Diretora Técnica: Dra. Daniella Regina Freitas – CRM-SP ______ · RQE ______</p></div>
- <div><h3>Navegação</h3><a href="#servicos">Serviços</a><a href="#metodo">Metodologia</a><a href="#fap">NTEP e FAP</a><a href="area/index.html">Área do cliente</a></div>
- <div><h3>Redes</h3><div class="soc"><a href="https://www.instagram.com/" aria-label="Instagram">IG</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a></div><p style="margin-top:12px">Perfis em adequação – ver plano</p></div>
- <div class="leg"><p>© 2026 NChaves. Todos os direitos reservados.</p><p>Desenvolvido por Axia Tecnologia e Gestão</p></div>
-</div></footer>
-
-<style>
-#modelos{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;gap:6px;align-items:center;background:#111;color:#fff;padding:6px;border-radius:999px;box-shadow:0 10px 40px #0006;font-size:14px;max-width:calc(100vw - 20px);overflow-x:auto}
-#modelos span{padding:0 10px;white-space:nowrap;opacity:.7}#modelos>*{flex:none}@media(max-width:600px){#modelos span{display:none}#modelos{left:10px;right:10px;transform:none}}
-#modelos button,#modelos a{border:0;background:transparent;color:#fff;min-height:40px;padding:0 14px;border-radius:999px;font:600 14px Inter;cursor:pointer;white-space:nowrap;text-decoration:none;display:grid;place-items:center}
-#modelos button[aria-pressed=true]{background:#04A752}
-#modelos a{background:#ffffff1f}
-footer{padding-bottom:96px!important}
-</style>
-<div id="modelos" role="toolbar" aria-label="Escolher modelo">
- <span>Modelo</span>
- <button data-m="a" aria-pressed="true">A · Clínico</button>
- <button data-m="b" aria-pressed="false">B · Verde profundo</button>
- <button data-m="c" aria-pressed="false">C · Pericial</button>
- <a href="plano/index.html">Plano de redes</a>
-</div>
+<section id="assinatura"><div class="w">
+ <h2>Assinatura mensal: site + Portal Apps Script</h2>
+ <p class="lead">Manutenção, segurança e evolução do site e do Portal NChaves num valor fixo por mês.</p>
+ <div class="pl" id="pl"></div>
+ <p class="cond">Contrato de 12 meses com reajuste anual pelo IPCA. Horas não usadas não acumulam. Pedidos além das horas do plano são orçados à parte.</p>
+</div></section>
+<footer>Axia Tecnologia e Gestão · contato@axiasuporte.com.br · WhatsApp (11) 93088-5099<br><a href="site/index.html">Ver os modelos</a> · <a href="area/index.html">Área do cliente</a> · <a href="plano/index.html">Plano de redes</a></footer>
 
 <script>
 {
+/* Valores editáveis da proposta */
+const ITENS=[
+ ['Site institucional no modelo escolhido','Até 8 páginas: início, empresa, 3 serviços, metodologia, equipe, contato; simulador de FAP',4500],
+ ['Área do cliente e integração com o Portal','Entrada pelo Google, acesso ao /exec, pedidos do site gravados no Portal',2200],
+ ['SEO técnico e Google','Dados estruturados, sitemap, 301, Search Console, GA4, Perfil da Empresa',1400],
+ ['Adequação das redes sociais','3 perfis, capas, bios, destaques e 9 posts iniciais',1600],
+ ['Configuração do Google Ads','Conta, conversões e 2 campanhas de pesquisa',900]];
+const PACOTE=8900, VERBA=1200;
+const PLANOS=[
+ ['Essencial',790,'Para manter tudo no ar e seguro.',['Site e Portal monitorados','Backups e correções','Suporte por chamado e WhatsApp','Até 4 h/mês de ajustes']],
+ ['Evolução',1490,'Para o Portal crescer e o site atrair.',['Tudo do Essencial','Até 12 h/mês de evolução do Portal (auditoria, usuários, backup)','SEO contínuo com 2 artigos/mês','Relatório mensal de acessos e pedidos'],1],
+ ['Completo',2690,'Para cuidar também da divulgação.',['Tudo do Evolução','Redes: 12 posts/mês e stories','Gestão do Google Ads (verba à parte)','Reunião mensal de resultados']]];
+const SEM=[['Semana 1','Aceite, escolha do modelo, textos, CRM/RQE e acessos'],['Semana 2','Site no modelo escolhido e páginas de serviço'],['Semana 3','Área do cliente e integração com o Portal'],['Semana 4','SEO, Analytics, Search Console e Perfil Google'],['Semana 5','Homologação com a NChaves, ajustes e Google Ads'],['Semana 6','Domínio nchaves.com.br no ar, lançamento das redes e treinamento']];
+const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
 const $=i=>document.getElementById(i);
-const fmt=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
-const f4=n=>n.toFixed(4).replace('.',',');
-function modelo(m){if(!/^[abc]$/.test(m))m='a';document.documentElement.dataset.modelo=m;
- document.querySelectorAll('#modelos button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
- document.querySelector('meta[name=theme-color]').content=m==='c'?'#04A752':'#0E3B2A';}
-document.querySelectorAll('#modelos button').forEach(b=>b.addEventListener('click',()=>{location.hash='modelo-'+b.dataset.m}));
-const lerHash=()=>{const m=location.hash.match(/^#modelo-([abc])$/);if(m)modelo(m[1])};
-addEventListener('hashchange',lerHash);lerHash();
-$('menu').addEventListener('click',()=>$('nav').classList.toggle('on'));
-$('nav').addEventListener('click',e=>{if(e.target.tagName==='A')$('nav').classList.remove('on')});
-function sim(){const folha=+$('folha').value||0,rat=+$('rat').value/100,a=+$('fap1').value,b=+$('fap2').value;
- $('fapv').textContent=f4(a);$('metav').textContent=f4(b);
- const base=folha*13.33*rat,c1=base*a,c2=base*b;
- $('r1').textContent=fmt(c1);$('r2').textContent=fmt(c2);$('r3').textContent=fmt(c1-c2);
- $('rb').style.width=(c1?Math.max(0,Math.min(100,(c1-c2)/c1*100)):0)+'%';}
-['folha','rat','fap1','fap2'].forEach(i=>$(i).addEventListener('input',sim));sim();
-/* No site publicado: defina ORCAMENTO_URL com a URL /exec do Portal (doPost grava o pedido). */
-const ORCAMENTO_URL='';
-$('form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('ok');ok.hidden=false;
- const dados={nome:$('nome').value,empresa:$('empresa_f').value,email:$('email').value,telefone:$('tel').value,servico:$('servico').value,mensagem:$('msg').value,origem:'site'};
- if(!ORCAMENTO_URL){ok.textContent='Modelo: o envio ainda não está ligado. No site publicado, o pedido cai direto no Portal NChaves.';return}
- try{await fetch(ORCAMENTO_URL,{method:'POST',mode:'no-cors',body:JSON.stringify(dados)});ok.textContent='Pedido recebido. Retornaremos em até 1 dia útil.';e.target.reset()}
- catch(_){ok.textContent='Não foi possível enviar agora. Ligue (11) 3253-3522 ou escreva para info@nchaves.com.br.'}});
+const soma=ITENS.reduce((a,x)=>a+x[2],0);
+$('itens').innerHTML=ITENS.map(([t,d,v])=>`<tr><td>${t}<small>${d}</small></td><td>${brl(v)}</td></tr>`).join('')+`<tr class="sub"><td>Soma dos itens</td><td>${brl(soma)}</td></tr>`;
+$('pacote').textContent=brl(PACOTE);$('soma').textContent=brl(soma);$('verba').textContent=brl(VERBA)+'/mês';
+$('pl').innerHTML=PLANOS.map(([n,v,d,l,r])=>`<article class="${r?'rec':''}"><h3>${n}</h3><b>${brl(v)}<small>/mês</small></b><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+$('sem').innerHTML=SEM.map(([s,t])=>`<div><b>${s}</b><p>${t}</p></div>`).join('');
+$('kpi').innerHTML=[[brl(PACOTE),'implantação completa'],['6 semanas','prazo médio'],['a partir de '+brl(PLANOS[0][1]),'assinatura mensal']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+const ES=[['Site novo',['Modelo escolhido entre A, B e C','Páginas por serviço e metodologia','Simulador de FAP','Formulário de orçamento','Rodapé com dados exigidos pelo CFM','Celular, tablet e computador']],
+ ['Área do cliente e gestão',['Tela de entrada com conta Google','Acesso ao Portal pela versão /exec','Pedidos do site direto no Portal','Atalhos do administrador','Portal aberto em nova guia ou dentro do site']],
+ ['Presença digital',['Redes padronizadas (Facebook, Instagram, LinkedIn)','Plano de 90 dias e modelos de post','SEO técnico e Perfil da Empresa no Google','Google Ads configurado e medido','Treinamento da equipe']]];
+$('es').innerHTML=ES.map(([t,l])=>`<article><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
